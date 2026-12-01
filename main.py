@@ -7,10 +7,9 @@ did what gravity does.
 
 from pathlib import Path
 
-LINE = (
-    "Sorry, but you left a full coffee beside my sunbeam, "
-    "so gravity simply returned it to the keyboard."
-)
+APOLOGY = "Sorry, but you left a full coffee beside my sunbeam,"
+BLAME = "so gravity simply returned it to the keyboard."
+LINE = f"{APOLOGY} {BLAME}"
 
 
 def main() -> None:
